@@ -4,7 +4,8 @@ source "https://rubygems.org"
 
 gemspec
 
-gem "maxitest", "~> 4.4"
-gem "minitest", "~> 5.0"
+gem "maxitest", "~> 7.0"
+gem "minitest", "~> 6.0"
+gem "mutex_m"
 gem "rake", "~> 13.0"
 gem "rubocop", require: false, github: "joeldrapper/rubocop", branch: "rubocop-user-agent"
